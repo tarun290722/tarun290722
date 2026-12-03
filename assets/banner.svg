@@ -1,0 +1,64 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0c2d48" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="250" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(35) scale(340 200)">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 200) rotate(-25) scale(360 210)">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Rounded Background -->
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="260" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowLeft)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowRight)" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Subtle Decorative Code Brackets -->
+  <text x="72" y="148" fill="#38bdf8" fill-opacity="0.16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="96" font-weight="700">&lt;</text>
+  <text x="1062" y="148" fill="#818cf8" fill-opacity="0.16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="96" font-weight="700">/&gt;</text>
+
+  <!-- Main Heading -->
+  <text x="600" y="102" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">
+    Hi, I'm Tarun Sharma
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="300" y="122" width="600" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Subtitle -->
+  <text x="600" y="156" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
+    Full Stack Developer  •  Backend &amp; Generative AI Builder
+  </text>
+
+  <!-- Tech Pill Highlights -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">
+    <rect x="292" y="182" width="136" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="360" y="201" text-anchor="middle" fill="#38bdf8">Next.js / React</text>
+
+    <rect x="444" y="182" width="144" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="516" y="201" text-anchor="middle" fill="#38bdf8">Node.js / Strapi</text>
+
+    <rect x="604" y="182" width="152" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="680" y="201" text-anchor="middle" fill="#38bdf8">PostgreSQL / Redis</text>
+
+    <rect x="772" y="182" width="136" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55" />
+    <text x="840" y="201" text-anchor="middle" fill="#a5b4fc">RAG &amp; Local LLMs</text>
+  </g>
+</svg>
