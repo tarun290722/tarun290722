@@ -52,13 +52,13 @@ I'm **Tarun Sharma**, a **Bachelor of Computer Applications (BCA)** graduate and
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python_(Learning)-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python_%28Learning%29-3776AB?style=flat-square&logo=python&logoColor=white) |
 | **Frontend & Motion** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) |
 | **Backend & CMS** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Strapi](https://img.shields.io/badge/Strapi-2F2E8B?style=flat-square&logo=strapi&logoColor=white) ![JWT](https://img.shields.io/badge/JWT_&_Bcrypt-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
 | **Databases & ORMs** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Knex.js](https://img.shields.io/badge/Knex.js-D26B38?style=flat-square) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square) |
 | **Caching & Queues** | ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-E11D48?style=flat-square) |
 | **Generative AI & Vectors** | ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![RAG](https://img.shields.io/badge/RAG_%26_Embeddings-6366F1?style=flat-square) |
-| **E-Commerce & Integrations** | ![Shopify](https://img.shields.io/badge/Shopify_Storefront_API-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![Shiprocket](https://img.shields.io/badge/Shiprocket-6C38FF?style=flat-square) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white) |
+| **E-Commerce & Integrations** | ![Shopify](https://img.shields.io/badge/Shopify_Storefront_API-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF) ![Shiprocket](https://img.shields.io/badge/Shiprocket-6C38FF?style=flat-square) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square) |
 | **Architecture** | `REST APIs` • `Microservices` • `Multi-Tenancy` • `SSR & Technical SEO` |
 
 ---
@@ -122,8 +122,12 @@ I'm **Tarun Sharma**, a **Bachelor of Computer Applications (BCA)** graduate and
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=tarun290722&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun290722&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tarun290722&theme=tokyonight" alt="GitHub Profile Summary" />
+
+<br/>
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tarun290722&theme=tokyonight" alt="GitHub Stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tarun290722&theme=tokyonight" alt="Top Languages" />
 
 <br/>
 
