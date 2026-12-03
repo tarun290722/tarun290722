@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=210&section=header&text=Hi%2C%20I'm%20Tarun%20Sharma&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20%26%20Generative%20AI%20Builder&descAlignY=58&descSize=18" width="100%" alt="Tarun Sharma Banner" />
+<img src="./assets/banner.svg" width="100%" alt="Tarun Sharma Banner" />
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://git.io/typing-svg">
