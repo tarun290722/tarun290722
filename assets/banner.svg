@@ -1,64 +1,42 @@
-<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 264" width="1080" height="264" role="img" aria-labelledby="title">
+  <title id="title">Tarun Sharma • Full Stack Developer • Backend and Generative AI</title>
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090d16" />
-      <stop offset="55%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#0c2d48" />
-    </linearGradient>
-    <linearGradient id="accentLine" x1="250" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
-    </linearGradient>
-    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(35) scale(340 200)">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 200) rotate(-25) scale(360 210)">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.8" fill="#394159"/>
     </pattern>
+    <linearGradient id="night">
+      <stop stop-color="#101525"/>
+      <stop offset="1" stop-color="#202142"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" x2="1">
+      <stop stop-color="#7173fb"/>
+      <stop offset="1" stop-color="#64ffd3"/>
+    </linearGradient>
+    <style>
+      @keyframes sparkle { 50% { opacity: .3 } }
+      @media (prefers-reduced-motion: no-preference) {
+        .star { animation: sparkle 2s ease-in-out infinite }
+        .cursor { animation: sparkle 1.2s steps(2) infinite }
+      }
+    </style>
   </defs>
-
-  <!-- Rounded Background -->
-  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)" />
-  <rect width="1200" height="260" rx="16" fill="url(#grid)" />
-  <rect width="1200" height="260" rx="16" fill="url(#glowLeft)" />
-  <rect width="1200" height="260" rx="16" fill="url(#glowRight)" />
-  <rect x="1" y="1" width="1198" height="258" rx="15" stroke="#1e293b" stroke-width="2" />
-
-  <!-- Subtle Decorative Code Brackets -->
-  <text x="72" y="148" fill="#38bdf8" fill-opacity="0.16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="96" font-weight="700">&lt;</text>
-  <text x="1062" y="148" fill="#818cf8" fill-opacity="0.16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="96" font-weight="700">/&gt;</text>
-
-  <!-- Main Heading -->
-  <text x="600" y="102" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">
-    Hi, I'm Tarun Sharma
-  </text>
-
-  <!-- Accent Divider -->
-  <rect x="300" y="122" width="600" height="2" rx="1" fill="url(#accentLine)" />
-
-  <!-- Subtitle -->
-  <text x="600" y="156" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
-    Full Stack Developer  •  Backend &amp; Generative AI Builder
-  </text>
-
-  <!-- Tech Pill Highlights -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">
-    <rect x="292" y="182" width="136" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
-    <text x="360" y="201" text-anchor="middle" fill="#38bdf8">Next.js / React</text>
-
-    <rect x="444" y="182" width="144" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
-    <text x="516" y="201" text-anchor="middle" fill="#38bdf8">Node.js / Strapi</text>
-
-    <rect x="604" y="182" width="152" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" />
-    <text x="680" y="201" text-anchor="middle" fill="#38bdf8">PostgreSQL / Redis</text>
-
-    <rect x="772" y="182" width="136" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55" />
-    <text x="840" y="201" text-anchor="middle" fill="#a5b4fc">RAG &amp; Local LLMs</text>
+  <rect width="1080" height="264" rx="24" fill="url(#night)"/>
+  <rect x="625" width="432" height="264" fill="url(#dots)"/>
+  <g font-family="Consolas,monospace" font-size="20" fill="#70ffcf">
+    <text x="52" y="61">&gt; @tarun290722</text>
+    <rect class="cursor" x="228" y="44" width="11" height="20"/>
   </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="48" y="151" font-size="82" font-weight="750" fill="#f7f9ff" letter-spacing="-3">Tarun Sharma</text>
+    <text x="52" y="207" font-size="27" fill="#c8cff3">Full Stack Developer · Backend &amp; Generative AI</text>
+  </g>
+  <path d="M672 176h64V80h96v96h96v-64h32" stroke="#100f24" stroke-width="32" fill="none" transform="translate(0 6)"/>
+  <path d="M672 176h76V80h96v96h96v-64h32" stroke="url(#tail)" stroke-width="24" stroke-dasharray="24 8" stroke-dashoffset="12" fill="none"/>
+  <g transform="translate(941 94)">
+    <rect width="40" height="36" rx="8" fill="#70ffcf"/>
+    <path d="M25 6h7v7h-7zM25 23h7v7h-7z" fill="#101525"/>
+    <path d="M40 18h12l5 -5m-5 5 5 5" stroke="#ff8799" stroke-width="4" fill="none"/>
+  </g>
+  <path class="star" fill="#ffbe75" d="M1024 95l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+  <path fill="#b0a4ff" d="M896 33v26m-13-13h26M784 201v20m-10-10h20" stroke="#b0a4ff" stroke-width="5"/>
 </svg>
